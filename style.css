@@ -8,9 +8,11 @@
   --blue-muted:    rgba(14, 165, 233, 0.18);
   --blue-border:   rgba(14, 165, 233, 0.22);
   --text-primary:  #f0f8ff;
-  --text-secondary:rgba(200, 225, 255, 0.72);
-  --text-muted:    rgba(160, 200, 240, 0.55);
+  --text-secondary:rgba(200, 225, 255, 0.78);
+  /* Brightened so small muted text clears WCAG AA (~6.6:1) on the dark base */
+  --text-muted:    #7d9cbe;
   --accent-glow:   rgba(14, 165, 233, 0.28);
+  --focus-ring:    #fbbf24;
   --font-display:  'Syne', sans-serif;
   --font-body:     'DM Sans', sans-serif;
   --radius-card:   20px;
@@ -34,6 +36,20 @@ body {
 img { display: block; max-width: 100%; }
 p   { margin: 0; }
 
+/* ─── GLOBAL FOCUS VISIBILITY ────────────────────────── */
+/* A clear, high-contrast focus ring for keyboard users on every interactive element */
+a:focus-visible,
+button:focus-visible,
+.lang-pill:focus-visible,
+.footer-nav a:focus-visible,
+.pillar-card:focus-visible,
+.form-control:focus-visible,
+.form-select:focus-visible,
+.btn:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
 /* ─── NOISE TEXTURE OVERLAY ──────────────────────────── */
 body::before {
   content: '';
@@ -52,43 +68,7 @@ body::before {
   font-weight: 700; border-radius: 0 0 0.5rem 0.5rem;
   z-index: 2000;
 }
-.skip-link:focus { left: 1rem; outline: 3px solid #fbbf24; outline-offset: 3px; }
-
-/* ─── RTL TOGGLE BAR ─────────────────────────────────── */
-.rtl-toggle-bar {
-  position: sticky; top: 0; z-index: 100;
-  background: rgba(5, 15, 42, 0.92);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--blue-border);
-  padding: 0.6rem 1.5rem;
-  display: flex; align-items: center; justify-content: flex-end; gap: 0.75rem;
-}
-
-.rtl-toggle-bar span {
-  font-family: var(--font-body);
-  font-size: 0.82rem;
-  color: var(--text-muted);
-  letter-spacing: 0.04em;
-}
-
-.rtl-btn {
-  display: inline-flex; align-items: center; gap: 0.5rem;
-  padding: 0.42rem 1rem;
-  background: var(--blue-muted);
-  border: 1px solid var(--blue-border);
-  border-radius: var(--radius-pill);
-  color: var(--blue-vivid);
-  font-family: var(--font-body);
-  font-size: 0.82rem; font-weight: 600;
-  cursor: pointer;
-  transition: background var(--transition), box-shadow var(--transition);
-}
-.rtl-btn:hover {
-  background: rgba(14, 165, 233, 0.28);
-  box-shadow: 0 0 16px rgba(14, 165, 233, 0.2);
-}
-.rtl-btn svg { width: 14px; height: 14px; flex-shrink: 0; }
+.skip-link:focus { left: 1rem; outline: 3px solid var(--focus-ring); outline-offset: 3px; }
 
 /* ─── HERO ───────────────────────────────────────────── */
 .hero {
@@ -226,7 +206,8 @@ body::before {
   font-family: var(--font-body);
   transition: border-color var(--transition), box-shadow var(--transition);
 }
-.form-control::placeholder { color: rgba(255,255,255,0.35); }
+/* Brighter placeholder for legibility / contrast */
+.form-control::placeholder { color: rgba(255,255,255,0.6); }
 .form-control:focus,
 .form-select:focus {
   background: rgba(14,165,233,0.08);
@@ -359,14 +340,14 @@ body::before {
 .card-body { padding: 1.1rem 1.4rem 1.4rem; }
 
 .card-body p {
-  color: rgba(210, 235, 255, 0.82);
+  color: rgba(210, 235, 255, 0.85);
   font-size: 0.93rem;
   line-height: 1.6;
 }
 
 .card-detail {
   margin-top: 0.85rem;
-  color: rgba(160, 210, 255, 0.7);
+  color: rgba(175, 215, 255, 0.82);
   font-size: 0.88rem;
   max-height: 0; overflow: hidden; opacity: 0;
   transition: max-height 0.4s ease, opacity 0.4s ease;
@@ -390,27 +371,44 @@ body::before {
 .footer {
   position: relative; z-index: 1;
   border-top: 1px solid var(--blue-border);
-  padding: 1.75rem 1.5rem;
+  padding: 2.25rem 1.5rem;
   text-align: center;
   color: var(--text-muted);
   font-size: 0.85rem;
 }
-.footer code {
-  background: var(--blue-muted);
-  padding: 0.1em 0.45em;
-  border-radius: 4px;
-  color: var(--blue-vivid);
-  font-size: 0.82em;
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem 1.6rem;
+  margin-bottom: 1rem;
 }
+
+.footer-nav a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: color var(--transition);
+}
+.footer-nav a:hover,
+.footer-nav a:focus { color: var(--blue-vivid); text-decoration: underline; }
+
+.footer-copy {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  margin-bottom: 0.35rem;
+}
+
+#footer-note { color: var(--text-muted); }
 
 /* ─── RTL ADJUSTMENTS ────────────────────────────────── */
 [dir="rtl"] .hero-content     { text-align: center; }
 [dir="rtl"] .subscribe-copy,
 [dir="rtl"] .subscribe-card   { text-align: right; direction: rtl; }
 [dir="rtl"] .timeline-header  { text-align: right; }
-[dir="rtl"] .scroll-note,
-[dir="rtl"] .footer            { text-align: right; }
-[dir="rtl"] .rtl-toggle-bar   { justify-content: flex-start; }
+[dir="rtl"] .scroll-note      { text-align: right; }
 [dir="rtl"] .timeline         { flex-direction: row-reverse; }
 [dir="rtl"] .brand-bar        { flex-direction: row-reverse; }
 
@@ -474,9 +472,10 @@ body::before {
   color: var(--blue-vivid);
   border-color: var(--blue-vivid);
 }
+/* Darker active background so white text clears WCAG AA (~5.9:1) */
 .lang-pill.active {
-  background: var(--blue-vivid);
-  border-color: var(--blue-vivid);
+  background: #0369a1;
+  border-color: #0a7ec0;
   color: #fff;
   font-weight: 700;
   box-shadow: 0 0 12px rgba(14,165,233,0.35);
@@ -526,7 +525,6 @@ body::before {
   transform: translateY(-6px);
   border-color: rgba(14,165,233,0.45);
   box-shadow: 0 20px 50px rgba(0,0,0,0.35), 0 0 0 1px rgba(14,165,233,0.2);
-  outline: none;
 }
 
 .pillar-icon {

@@ -255,7 +255,7 @@
               </div>
               <div class="mb-3">
                 <label for="subscriber-email" class="form-label" id="label-email">Email address</label>
-                <input type="email" id="subscriber-email" name="email" class="form-control" placeholder="you@example.com" autocomplete="email" required />
+                <input type="email" id="subscriber-email" name="email" class="form-control" placeholder="you@example.com" autocomplete="email" aria-describedby="email-hint" required />
                 <div class="form-text" id="email-hint">We will never share your email address.</div>
               </div>
               <div class="mb-4">
@@ -268,7 +268,7 @@
                   <option value="zh">Chinese</option>
                   <option value="hi">Hindi</option>
                 </select>
-                <div id="language-help" class="form-text" id="lang-hint">Choose the language for newsletter updates.</div>
+                <div id="language-help" class="form-text">Choose the language for newsletter updates.</div>
               </div>
               <button type="submit" class="btn btn-primary btn-lg w-100" id="btn-subscribe">Subscribe now</button>
               <p class="form-note mt-3" aria-live="polite" id="form-note">Joining our newsletter helps share sustainable innovation across global teams.</p>
@@ -280,7 +280,13 @@
 
   </main>
 
-  <footer class="footer">
+  <footer class="footer" role="contentinfo">
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="#" id="footer-privacy">Privacy Policy</a>
+      <a href="#" id="footer-terms">Terms of Use</a>
+      <a href="#" id="footer-contact">Contact</a>
+    </nav>
+    <p class="footer-copy" id="footer-copy">© 2026 Intel Corporation. All rights reserved.</p>
     <p id="footer-note">Built for inclusive teams and global languages.</p>
   </footer>
 
@@ -316,6 +322,10 @@
       btnSubscribe: 'Subscribe now',
       formNote: 'Joining our newsletter helps share sustainable innovation across global teams.',
       modalClose: 'Close',
+      navPrivacy: 'Privacy Policy',
+      navTerms: 'Terms of Use',
+      navContact: 'Contact',
+      copyright: '© 2026 Intel Corporation. All rights reserved.',
       footerNote: 'Built for inclusive teams and global languages.',
       cards: [
         { title:'Intel Founded',        body:"Robert Noyce and Gordon Moore rename the newly formed company NM Electronics to Intel Corporation, opening the door to future innovation.", detail:"Early leadership set the stage for responsible technology development and long-term environmental stewardship." },
@@ -358,6 +368,10 @@
       btnSubscribe: 'اشترك الآن',
       formNote: 'الانضمام إلى نشرتنا يساعد على نشر الابتكار المستدام عبر الفرق العالمية.',
       modalClose: 'إغلاق',
+      navPrivacy: 'سياسة الخصوصية',
+      navTerms: 'شروط الاستخدام',
+      navContact: 'اتصل بنا',
+      copyright: '© 2026 شركة إنتل. جميع الحقوق محفوظة.',
       footerNote: 'مبني للفرق الشاملة واللغات العالمية.',
       cards: [
         { title:'تأسيس إنتل',           body:'أعاد روبرت نويس وغوردون مور تسمية الشركة من NM Electronics إلى Intel Corporation، فاتحين الباب أمام الابتكار المستقبلي.', detail:'وضع القادة الأوائل الأساس للتطوير التكنولوجي المسؤول والرعاية البيئية طويلة الأمد.' },
@@ -400,6 +414,10 @@
       btnSubscribe: 'Suscribirse ahora',
       formNote: 'Unirte a nuestro boletín ayuda a compartir la innovación sostenible con equipos globales.',
       modalClose: 'Cerrar',
+      navPrivacy: 'Política de privacidad',
+      navTerms: 'Términos de uso',
+      navContact: 'Contacto',
+      copyright: '© 2026 Intel Corporation. Todos los derechos reservados.',
       footerNote: 'Construido para equipos inclusivos y lenguajes globales.',
       cards: [
         { title:'Fundación de Intel',      body:'Robert Noyce y Gordon Moore renombran la empresa NM Electronics a Intel Corporation, abriendo la puerta a la innovación futura.', detail:'El liderazgo temprano sentó las bases para el desarrollo tecnológico responsable y la gestión ambiental a largo plazo.' },
@@ -442,6 +460,10 @@
       btnSubscribe: "S'abonner maintenant",
       formNote: "Rejoindre notre newsletter aide à partager l'innovation durable avec des équipes mondiales.",
       modalClose: 'Fermer',
+      navPrivacy: 'Politique de confidentialité',
+      navTerms: "Conditions d'utilisation",
+      navContact: 'Contact',
+      copyright: '© 2026 Intel Corporation. Tous droits réservés.',
       footerNote: 'Conçu pour des équipes inclusives et des langues mondiales.',
       cards: [
         { title:'Fondation d\'Intel',       body:'Robert Noyce et Gordon Moore renomment la société en Intel Corporation, ouvrant la voie à l\'innovation future.', detail:'Les premiers dirigeants ont posé les bases d\'un développement technologique responsable.' },
@@ -484,6 +506,10 @@
       btnSubscribe: '立即订阅',
       formNote: '加入我们的简报有助于在全球团队中分享可持续创新。',
       modalClose: '关闭',
+      navPrivacy: '隐私政策',
+      navTerms: '使用条款',
+      navContact: '联系我们',
+      copyright: '© 2026 英特尔公司。保留所有权利。',
       footerNote: '为包容性团队和全球语言而构建。',
       cards: [
         { title:'英特尔成立',     body:'罗伯特·诺伊斯和戈登·摩尔将新成立的公司更名为英特尔公司，为未来创新打开了大门。', detail:'早期领导层为负责任的技术开发和长期环境管理奠定了基础。' },
@@ -526,6 +552,10 @@
       btnSubscribe: 'अभी सदस्यता लें',
       formNote: 'हमारे न्यूज़लेटर में शामिल होना वैश्विक टीमों में टिकाऊ नवाचार साझा करने में मदद करता है।',
       modalClose: 'बंद करें',
+      navPrivacy: 'गोपनीयता नीति',
+      navTerms: 'उपयोग की शर्तें',
+      navContact: 'संपर्क करें',
+      copyright: '© 2026 इंटेल कॉर्पोरेशन। सर्वाधिकार सुरक्षित।',
       footerNote: 'समावेशी टीमों और वैश्विक भाषाओं के लिए बनाया गया।',
       cards: [
         { title:'इंटेल की स्थापना',    body:'रॉबर्ट नॉयस और गॉर्डन मूर ने NM Electronics का नाम बदलकर Intel Corporation किया, भविष्य के नवाचार का द्वार खोला।', detail:'शुरुआती नेतृत्व ने जिम्मेदार तकनीकी विकास की नींव रखी।' },
@@ -544,6 +574,9 @@
   // Pillar modal data index
   let currentPillarIndex = 0;
 
+  // Languages that should trigger a right-to-left layout
+  const RTL_LANGS = ['ar', 'he', 'fa', 'ur', 'ps', 'sd', 'yi'];
+
   // ─── APPLY TRANSLATION ───────────────────────────────────────────────────────
   function applyTranslation(lang) {
     const t = T[lang];
@@ -555,7 +588,9 @@
 
     // Active pill
     document.querySelectorAll('.lang-pill').forEach(btn => {
-      btn.classList.toggle('active', btn.dataset.lang === lang);
+      const isActive = btn.dataset.lang === lang;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
     });
 
     // Hero
@@ -567,7 +602,8 @@
     document.getElementById('tl-eyebrow').textContent = t.tlEyebrow;
     document.getElementById('tl-title').textContent   = t.tlTitle;
     document.getElementById('tl-desc').textContent    = t.tlDesc;
-    document.getElementById('scroll-note').childNodes[document.getElementById('scroll-note').childNodes.length - 1].textContent = ' ' + t.scrollNote;
+    const note = document.getElementById('scroll-note');
+    note.childNodes[note.childNodes.length - 1].textContent = ' ' + t.scrollNote;
 
     // Timeline cards
     document.querySelectorAll('.timeline-card').forEach((card, i) => {
@@ -602,7 +638,13 @@
     document.getElementById('btn-subscribe').textContent      = t.btnSubscribe;
     document.getElementById('form-note').textContent          = t.formNote;
     document.getElementById('modal-close-btn').textContent    = t.modalClose;
-    document.getElementById('footer-note').textContent        = t.footerNote;
+
+    // Footer
+    document.getElementById('footer-privacy').textContent = t.navPrivacy;
+    document.getElementById('footer-terms').textContent   = t.navTerms;
+    document.getElementById('footer-contact').textContent = t.navContact;
+    document.getElementById('footer-copy').textContent    = t.copyright;
+    document.getElementById('footer-note').textContent    = t.footerNote;
   }
 
   // ─── PILLAR MODAL ────────────────────────────────────────────────────────────
@@ -615,7 +657,40 @@
     document.getElementById('pillarModalBody').textContent  = pillar.modal;
   });
 
-  // ─── AUTO-DETECT LANGUAGE ────────────────────────────────────────────────────
+  // ─── KEYBOARD ACCESS FOR PILLAR CARDS ────────────────────────────────────────
+  // The pillar cards use role="button"; make Enter / Space activate them so
+  // keyboard users can open the modal just like a real button.
+  document.querySelectorAll('.pillar-card').forEach(card => {
+    card.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+        e.preventDefault();
+        this.click();
+      }
+    });
+  });
+
+  // ─── AUTO-DETECT LANGUAGE CHANGES (incl. Google Translate) ───────────────────
+  // Google Translate (browser/extension) changes the <html> lang attribute and
+  // adds a "translated-rtl" / "translated-ltr" class. We watch those attributes
+  // and flip the page direction to RTL or LTR automatically. This also covers the
+  // built-in language switcher, which sets the same lang attribute.
+  function syncDirToLang() {
+    const html = document.documentElement;
+    const lang = (html.getAttribute('lang') || 'en').split('-')[0].toLowerCase();
+    const isRtl = html.classList.contains('translated-rtl') || RTL_LANGS.includes(lang);
+    const desired = isRtl ? 'rtl' : 'ltr';
+    if (html.getAttribute('dir') !== desired) {
+      html.setAttribute('dir', desired);
+    }
+  }
+
+  const langObserver = new MutationObserver(syncDirToLang);
+  langObserver.observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ['lang', 'class']
+  });
+
+  // ─── AUTO-DETECT BROWSER LANGUAGE ON LOAD ────────────────────────────────────
   // Detects browser language and applies it if supported, otherwise defaults to English
   (function autoDetect() {
     const supported = Object.keys(T);
