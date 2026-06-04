@@ -1,216 +1,634 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Intel's sustainability journey — accessible design, RTL-ready layout, and a newsletter signup for global teams." />
   <title>Intel: Sustainability Through the Ages</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <!-- Header / Hero Section -->
-  <header class="hero">
+  <!-- LANGUAGE BAR -->
+  <div class="lang-bar" role="navigation" aria-label="Language selector">
+    <span class="lang-label" id="lang-bar-label">🌐 Language:</span>
+    <div class="lang-pills" role="group" aria-labelledby="lang-bar-label">
+      <button class="lang-pill active" data-lang="en" onclick="applyTranslation('en')">English</button>
+      <button class="lang-pill" data-lang="ar" onclick="applyTranslation('ar')">العربية</button>
+      <button class="lang-pill" data-lang="es" onclick="applyTranslation('es')">Español</button>
+      <button class="lang-pill" data-lang="fr" onclick="applyTranslation('fr')">Français</button>
+      <button class="lang-pill" data-lang="zh" onclick="applyTranslation('zh')">中文</button>
+      <button class="lang-pill" data-lang="hi" onclick="applyTranslation('hi')">हिन्दी</button>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero" role="banner">
+    <div class="hero-orb" aria-hidden="true"></div>
     <div class="hero-content">
-      <!-- Ask Copilot to teach you about `.svg`. 🙂 You'll need to resize the logo with CSS. -->
-      <div class="brand-bar">
-        <img class="logo" src="img/intel-header-logo.svg" alt="Intel Logo" />
-        <span>intel</span>
+      <div class="brand-bar" aria-label="Intel brand">
+        <img class="logo" src="img/intel-header-logo.svg" alt="Intel logo" />
+        <span id="brand-name">intel</span>
       </div>
-
-      <!-- Main title and subtitle -->
-      <h1>Sustainability Through the Ages</h1>
-      <p class="subtitle">
-        Explore Intel's innovation and sustainability journey with a modern
-        timeline of milestones that shaped cleaner technology and greener growth.
+      <h1 id="hero-title">Sustainability Through the Ages</h1>
+      <p class="subtitle" id="hero-subtitle">
+        Explore Intel's innovation and sustainability journey — a modern timeline of milestones that shaped cleaner technology and greener growth.
       </p>
     </div>
   </header>
 
-  <!-- Timeline Cards Section -->
-  <main class="timeline-wrapper">
-    <section class="timeline" aria-label="Intel sustainability timeline">
+  <main id="main-content" role="main">
 
-      <!-- Card 1: 1968 -->
-      <article class="timeline-card">
-        <div class="card-header">
-          <h2>1968</h2>
-          <h3>Intel Founded</h3>
-        </div>
-        <!-- Add image -->
-        <img src="img/1.jpg" alt="Vintage technology lab representing Intel founding" />
-        <div class="card-body">
-          <p>
-            Robert Noyce and Gordon Moore rename the newly formed company NM
-            Electronics to Intel Corporation, opening the door to future
-            innovation.
-          </p>
-          <p class="card-detail">
-            Early leadership set the stage for responsible technology development
-            and long-term environmental stewardship.
-          </p>
-        </div>
-      </article>
+    <!-- TIMELINE SECTION -->
+    <section class="timeline-wrapper" aria-label="Intel sustainability timeline">
+      <div class="timeline-header">
+        <span class="eyebrow" id="tl-eyebrow">Our journey</span>
+        <h2 id="tl-title">Milestones in sustainability</h2>
+        <p id="tl-desc">From founding to net-zero commitments — explore the key moments that defined Intel's environmental path.</p>
+      </div>
 
-      <!-- Card 2: 1971 -->
-      <article class="timeline-card">
-        <div class="card-header">
-          <h2>1971</h2>
-          <h3>First Microprocessor</h3>
-        </div>
-        <!-- Add image -->
-        <img src="img/2.jpg" alt="Intel 4004 microprocessor" />
-        <div class="card-body">
-          <p>
-            Intel debuts the 4004, the world’s first commercial microprocessor.
-            This breakthrough transformed computing efficiency.
-          </p>
-          <p class="card-detail">
-            Smaller chips led the industry toward lower power and smarter device design.
-          </p>
-        </div>
-      </article>
+      <div class="timeline" role="list">
 
-      <!-- Card 3: 1978 -->
-      <article class="timeline-card">
-        <div class="card-header">
-          <h2>1978</h2>
-          <h3>8086 Processor</h3>
-        </div>
-        <!-- Add image -->
-        <img src="img/3.jpg" alt="Intel 8086 processor" />
-        <div class="card-body">
-          <p>
-            The 8086 processor launches, establishing the x86 architecture used
-            across millions of devices worldwide.
-          </p>
-          <p class="card-detail">
-            This era marked expansion in performance and efficiency for computing.
-          </p>
-        </div>
-      </article>
+        <article class="timeline-card" role="listitem">
+          <div class="card-header">
+            <h2 class="card-year">1968</h2>
+            <h3 class="card-title">Intel Founded</h3>
+          </div>
+          <img src="img/1.jpg" alt="Vintage technology lab representing Intel founding" />
+          <div class="card-body">
+            <p class="card-body-text">Robert Noyce and Gordon Moore rename the newly formed company NM Electronics to Intel Corporation, opening the door to future innovation.</p>
+            <p class="card-detail">Early leadership set the stage for responsible technology development and long-term environmental stewardship.</p>
+          </div>
+        </article>
 
-      <!-- Card 4: 1985 -->
-      <article class="timeline-card">
-        <div class="card-header">
-          <h2>1985</h2>
-          <h3>386 Processor</h3>
-        </div>
-        <!-- Add image -->
-        <img src="img/4.jpg" alt="Intel 80386 processor chip" />
-        <div class="card-body">
-          <p>
-            Intel introduces the 386 processor, bringing 32-bit architecture and
-            advanced multitasking to personal computers.
-          </p>
-          <p class="card-detail">
-            The move toward more capable systems also enabled smarter energy use.
-          </p>
-        </div>
-      </article>
+        <article class="timeline-card" role="listitem">
+          <div class="card-header">
+            <h2 class="card-year">1971</h2>
+            <h3 class="card-title">First Microprocessor</h3>
+          </div>
+          <img src="img/2.jpg" alt="Intel 4004 microprocessor" />
+          <div class="card-body">
+            <p class="card-body-text">Intel debuts the 4004, the world's first commercial microprocessor. This breakthrough transformed computing efficiency.</p>
+            <p class="card-detail">Smaller chips led the industry toward lower power and smarter device design.</p>
+          </div>
+        </article>
 
-      <!-- Card 5: 2006 -->
-      <article class="timeline-card">
-        <div class="card-header">
-          <h2>2006</h2>
-          <h3>Peak GHG Emissions</h3>
-        </div>
-        <!-- Add image -->
-        <img src="img/2006.png" alt="Industrial emissions and smokestacks" />
-        <div class="card-body">
-          <p>
-            Intel experiences its highest annual emissions as operations grow.
-            This milestone prompted major investments in renewable energy.
-          </p>
-          <p class="card-detail">
-            The response launched a stronger focus on efficiency, waste reduction,
-            and cleaner manufacturing.
-          </p>
-        </div>
-      </article>
+        <article class="timeline-card" role="listitem">
+          <div class="card-header">
+            <h2 class="card-year">1978</h2>
+            <h3 class="card-title">8086 Processor</h3>
+          </div>
+          <img src="img/3.jpg" alt="Intel 8086 processor" />
+          <div class="card-body">
+            <p class="card-body-text">The 8086 processor launches, establishing the x86 architecture used across millions of devices worldwide.</p>
+            <p class="card-detail">This era marked expansion in performance and efficiency for computing.</p>
+          </div>
+        </article>
 
-      <!-- Card 6: 2020 -->
-      <article class="timeline-card">
-        <div class="card-header">
-          <h2>2020</h2>
-          <h3>RISE Strategy</h3>
-        </div>
-        <!-- Add image -->
-        <img src="img/2020.png" alt="Wind turbines and renewable energy" />
-        <div class="card-body">
-          <p>
-            Intel launches the RISE strategy, introducing 2030 goals for climate,
-            water, and waste action.
-          </p>
-          <p class="card-detail">
-            This strategic shift drives internal sustainability progress and
-            industry collaboration.
-          </p>
-        </div>
-      </article>
+        <article class="timeline-card" role="listitem">
+          <div class="card-header">
+            <h2 class="card-year">1985</h2>
+            <h3 class="card-title">386 Processor</h3>
+          </div>
+          <img src="img/4.jpg" alt="Intel 80386 processor chip" />
+          <div class="card-body">
+            <p class="card-body-text">Intel introduces the 386 processor, bringing 32-bit architecture and advanced multitasking to personal computers.</p>
+            <p class="card-detail">The move toward more capable systems also enabled smarter energy use.</p>
+          </div>
+        </article>
 
-      <!-- Card 7: 2022 -->
-      <article class="timeline-card">
-        <div class="card-header">
-          <h2>2022</h2>
-          <h3>Net-Zero By 2040</h3>
-        </div>
-        <!-- Add image -->
-        <img src="img/2022.jpeg" alt="Forest and clean environment for net-zero goals" />
-        <div class="card-body">
-          <p>
-            Intel commits to net-zero greenhouse gas emissions across global
-            operations by 2040.
-          </p>
-          <p class="card-detail">
-            The pledge reinforces long-term scaling of renewable energy and carbon
-            reduction programs.
-          </p>
-        </div>
-      </article>
+        <article class="timeline-card" role="listitem">
+          <div class="card-header">
+            <h2 class="card-year">2006</h2>
+            <h3 class="card-title">Peak GHG Emissions</h3>
+          </div>
+          <img src="img/2006.png" alt="Industrial emissions and smokestacks" />
+          <div class="card-body">
+            <p class="card-body-text">Intel experiences its highest annual emissions as operations grow. This milestone prompted major investments in renewable energy.</p>
+            <p class="card-detail">The response launched a stronger focus on efficiency, waste reduction, and cleaner manufacturing.</p>
+          </div>
+        </article>
 
-      <!-- Card 8: 2023 -->
-      <article class="timeline-card">
-        <div class="card-header">
-          <h2>2023</h2>
-          <h3>Renewable Electricity</h3>
-        </div>
-        <!-- Add image -->
-        <img src="img/2023.jpeg" alt="Solar panels representing renewable electricity" />
-        <div class="card-body">
-          <p>
-            Intel reaches 99% renewable electricity usage worldwide, cutting
-            carbon intensity across operations.
-          </p>
-          <p class="card-detail">
-            This achievement supports sustainable growth across Intel’s supply chain.
-          </p>
-        </div>
-      </article>
+        <article class="timeline-card" role="listitem">
+          <div class="card-header">
+            <h2 class="card-year">2020</h2>
+            <h3 class="card-title">RISE Strategy</h3>
+          </div>
+          <img src="img/2020.png" alt="Wind turbines and renewable energy" />
+          <div class="card-body">
+            <p class="card-body-text">Intel launches the RISE strategy, introducing 2030 goals for climate, water, and waste action.</p>
+            <p class="card-detail">This strategic shift drives internal sustainability progress and industry collaboration.</p>
+          </div>
+        </article>
 
-      <!-- Card 9: 2024 -->
-      <article class="timeline-card">
-        <div class="card-header">
-          <h2>2024</h2>
-          <h3>Sustainability Summit</h3>
-        </div>
-        <!-- Add image -->
-        <img src="img/2024.jpeg" alt="Conference attendees and sustainable leadership summit" />
-        <div class="card-body">
-          <p>
-            Intel hosts the Sustainability Summit, inviting partners and experts
-            to advance green semiconductor manufacturing.
-          </p>
-          <p class="card-detail">
-            The summit highlights collaboration, innovation, and measurable impact.
-          </p>
-        </div>
-      </article>
+        <article class="timeline-card" role="listitem">
+          <div class="card-header">
+            <h2 class="card-year">2022</h2>
+            <h3 class="card-title">Net-Zero By 2040</h3>
+          </div>
+          <img src="img/2022.jpeg" alt="Forest and clean environment for net-zero goals" />
+          <div class="card-body">
+            <p class="card-body-text">Intel commits to net-zero greenhouse gas emissions across global operations by 2040.</p>
+            <p class="card-detail">The pledge reinforces long-term scaling of renewable energy and carbon reduction programs.</p>
+          </div>
+        </article>
+
+        <article class="timeline-card" role="listitem">
+          <div class="card-header">
+            <h2 class="card-year">2023</h2>
+            <h3 class="card-title">Renewable Electricity</h3>
+          </div>
+          <img src="img/2023.jpeg" alt="Solar panels representing renewable electricity" />
+          <div class="card-body">
+            <p class="card-body-text">Intel reaches 99% renewable electricity usage worldwide, cutting carbon intensity across operations.</p>
+            <p class="card-detail">This achievement supports sustainable growth across Intel's supply chain.</p>
+          </div>
+        </article>
+
+        <article class="timeline-card" role="listitem">
+          <div class="card-header">
+            <h2 class="card-year">2024</h2>
+            <h3 class="card-title">Sustainability Summit</h3>
+          </div>
+          <img src="img/2024.jpeg" alt="Conference attendees and sustainable leadership summit" />
+          <div class="card-body">
+            <p class="card-body-text">Intel hosts the Sustainability Summit, inviting partners and experts to advance green semiconductor manufacturing.</p>
+            <p class="card-detail">The summit highlights collaboration, innovation, and measurable impact.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="scroll-note" id="scroll-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M15 6l6 6-6 6"/></svg>
+        Scroll horizontally to explore Intel's sustainability milestones
+      </p>
     </section>
 
-    <!-- Scroll hint for desktop users -->
-    <div class="scroll-note">
-      <p>Scroll horizontally to explore Intel’s sustainability milestones.</p>
+    <hr class="section-divider" />
+
+    <!-- SUSTAINABILITY PILLARS SECTION -->
+    <section class="pillars-section" aria-labelledby="pillars-heading">
+      <div class="pillars-header">
+        <span class="eyebrow" id="pillars-eyebrow">Our commitments</span>
+        <h2 id="pillars-heading">Driving change across three pillars</h2>
+        <p id="pillars-desc">Intel's sustainability strategy is built on three core areas of impact that guide every decision we make.</p>
+      </div>
+
+      <div class="row g-4 justify-content-center pillars-grid">
+
+        <div class="col-12 col-md-4">
+          <article class="pillar-card h-100" data-bs-toggle="modal" data-bs-target="#pillarModal" data-pillar="0" tabindex="0" role="button" aria-label="Learn more about RISE Strategy">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 16l4-4 4 4 4-4"/></svg>
+            </div>
+            <h3 class="pillar-title" id="pillar-title-0">RISE Strategy</h3>
+            <p class="pillar-body" id="pillar-body-0">Within Intel's RISE strategy (Responsible, Inclusive, Sustainable, and Enabling), Intel set ambitious 2030 goals, driving industry-level climate action, water stewardship, and waste management.</p>
+            <span class="pillar-learn" id="pillar-learn-0">Learn more →</span>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <article class="pillar-card h-100" data-bs-toggle="modal" data-bs-target="#pillarModal" data-pillar="1" tabindex="0" role="button" aria-label="Learn more about Commitment">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            </div>
+            <h3 class="pillar-title" id="pillar-title-1">Commitment</h3>
+            <p class="pillar-body" id="pillar-body-1">In 2022, Intel committed to achieving net-zero greenhouse gas emissions (Scopes 1 and 2) by 2040. This commitment is backed by partnerships and environmental initiatives across the semiconductor industry.</p>
+            <span class="pillar-learn" id="pillar-learn-1">Learn more →</span>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <article class="pillar-card h-100" data-bs-toggle="modal" data-bs-target="#pillarModal" data-pillar="2" tabindex="0" role="button" aria-label="Learn more about Water and Waste">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6 8 4 12 4 15a8 8 0 0 0 16 0c0-3-2-7-8-13z"/></svg>
+            </div>
+            <h3 class="pillar-title" id="pillar-title-2">Water &amp; Waste</h3>
+            <p class="pillar-body" id="pillar-body-2">Intel conserves billions of gallons of water annually and collaborates with local communities to restore watersheds. Intel also recycles waste materials to reduce landfill and promote circular economy principles.</p>
+            <span class="pillar-learn" id="pillar-learn-2">Learn more →</span>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BOOTSTRAP MODAL for pillar details -->
+    <div class="modal fade" id="pillarModal" tabindex="-1" aria-labelledby="pillarModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content pillar-modal-content">
+          <div class="modal-header border-0">
+            <h5 class="modal-title" id="pillarModalLabel"></h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body" id="pillarModalBody"></div>
+          <div class="modal-footer border-0">
+            <button type="button" class="btn btn-primary" data-bs-dismiss="modal" id="modal-close-btn">Close</button>
+          </div>
+        </div>
+      </div>
     </div>
+
+    <hr class="section-divider" />
+
+    <!-- SUBSCRIBE SECTION -->
+    <section class="subscribe-section" aria-labelledby="newsletter-heading">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <div class="subscribe-copy">
+            <span class="eyebrow" id="news-eyebrow">Newsletter signup</span>
+            <h2 id="newsletter-heading">Join our sustainability newsletter</h2>
+            <p id="news-desc">Receive stories, progress updates, and tips on renewable energy and responsible innovation delivered to your inbox.</p>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <aside class="subscribe-card" aria-labelledby="newsletter-heading">
+            <form action="#" method="post">
+              <div class="mb-3">
+                <label for="subscriber-name" class="form-label" id="label-name">Full name</label>
+                <input type="text" id="subscriber-name" name="name" class="form-control" placeholder="Your name" autocomplete="name" required />
+              </div>
+              <div class="mb-3">
+                <label for="subscriber-email" class="form-label" id="label-email">Email address</label>
+                <input type="email" id="subscriber-email" name="email" class="form-control" placeholder="you@example.com" autocomplete="email" required />
+                <div class="form-text" id="email-hint">We will never share your email address.</div>
+              </div>
+              <div class="mb-4">
+                <label for="subscriber-language" class="form-label" id="label-lang">Preferred language</label>
+                <select id="subscriber-language" name="language" class="form-select" aria-describedby="language-help">
+                  <option value="en">English</option>
+                  <option value="ar">Arabic</option>
+                  <option value="es">Spanish</option>
+                  <option value="fr">French</option>
+                  <option value="zh">Chinese</option>
+                  <option value="hi">Hindi</option>
+                </select>
+                <div id="language-help" class="form-text" id="lang-hint">Choose the language for newsletter updates.</div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg w-100" id="btn-subscribe">Subscribe now</button>
+              <p class="form-note mt-3" aria-live="polite" id="form-note">Joining our newsletter helps share sustainable innovation across global teams.</p>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+
   </main>
+
+  <footer class="footer">
+    <p id="footer-note">Built for inclusive teams and global languages.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+  // ─── TRANSLATIONS ────────────────────────────────────────────────────────────
+  const T = {
+    en: {
+      dir: 'ltr',
+      brandName: 'intel',
+      heroTitle: 'Sustainability Through the Ages',
+      heroSubtitle: "Explore Intel's innovation and sustainability journey — a modern timeline of milestones that shaped cleaner technology and greener growth.",
+      tlEyebrow: 'Our journey',
+      tlTitle: 'Milestones in sustainability',
+      tlDesc: "From founding to net-zero commitments — explore the key moments that defined Intel's environmental path.",
+      scrollNote: "Scroll horizontally to explore Intel's sustainability milestones",
+      pillarsEyebrow: 'Our commitments',
+      pillarsHeading: 'Driving change across three pillars',
+      pillarsDesc: "Intel's sustainability strategy is built on three core areas of impact that guide every decision we make.",
+      pillars: [
+        { title:'RISE Strategy',   body:"Within Intel's RISE strategy (Responsible, Inclusive, Sustainable, and Enabling), Intel set ambitious 2030 goals, driving industry-level climate action, water stewardship, and waste management.", learn:'Learn more →', modal:"The RISE strategy is Intel's overarching framework for responsible business. It covers climate action, inclusive workforce goals, supply chain sustainability, and enabling customers to achieve their own sustainability targets through Intel's technology." },
+        { title:'Commitment',      body:'In 2022, Intel committed to achieving net-zero greenhouse gas emissions (Scopes 1 and 2) by 2040. This commitment is backed by partnerships and environmental initiatives across the semiconductor industry.', learn:'Learn more →', modal:'Intel\'s net-zero commitment spans Scope 1 and 2 emissions across all global operations. The company invests in renewable energy, energy-efficient manufacturing, and chemical abatement systems to systematically reduce its carbon footprint ahead of the 2040 deadline.' },
+        { title:'Water & Waste',   body:'Intel conserves billions of gallons of water annually and collaborates with local communities to restore watersheds. Intel also recycles waste materials to reduce landfill and promote circular economy principles.', learn:'Learn more →', modal:"Intel's water stewardship program targets net positive water use by restoring more water to local watersheds than it consumes in high-stress areas. On waste, Intel has achieved near-zero waste-to-landfill at multiple sites through recycling, reuse, and material recovery." },
+      ],
+      newsEyebrow: 'Newsletter signup',
+      newsTitle: 'Join our sustainability newsletter',
+      newsDesc: 'Receive stories, progress updates, and tips on renewable energy and responsible innovation delivered to your inbox.',
+      labelName: 'Full name', phName: 'Your name',
+      labelEmail: 'Email address', phEmail: 'you@example.com',
+      emailHint: 'We will never share your email address.',
+      labelLang: 'Preferred language',
+      langHint: 'Choose the language for newsletter updates.',
+      btnSubscribe: 'Subscribe now',
+      formNote: 'Joining our newsletter helps share sustainable innovation across global teams.',
+      modalClose: 'Close',
+      footerNote: 'Built for inclusive teams and global languages.',
+      cards: [
+        { title:'Intel Founded',        body:"Robert Noyce and Gordon Moore rename the newly formed company NM Electronics to Intel Corporation, opening the door to future innovation.", detail:"Early leadership set the stage for responsible technology development and long-term environmental stewardship." },
+        { title:'First Microprocessor', body:"Intel debuts the 4004, the world's first commercial microprocessor. This breakthrough transformed computing efficiency.", detail:"Smaller chips led the industry toward lower power and smarter device design." },
+        { title:'8086 Processor',       body:"The 8086 processor launches, establishing the x86 architecture used across millions of devices worldwide.", detail:"This era marked expansion in performance and efficiency for computing." },
+        { title:'386 Processor',        body:"Intel introduces the 386 processor, bringing 32-bit architecture and advanced multitasking to personal computers.", detail:"The move toward more capable systems also enabled smarter energy use." },
+        { title:'Peak GHG Emissions',   body:"Intel experiences its highest annual emissions as operations grow. This milestone prompted major investments in renewable energy.", detail:"The response launched a stronger focus on efficiency, waste reduction, and cleaner manufacturing." },
+        { title:'RISE Strategy',        body:"Intel launches the RISE strategy, introducing 2030 goals for climate, water, and waste action.", detail:"This strategic shift drives internal sustainability progress and industry collaboration." },
+        { title:'Net-Zero By 2040',     body:"Intel commits to net-zero greenhouse gas emissions across global operations by 2040.", detail:"The pledge reinforces long-term scaling of renewable energy and carbon reduction programs." },
+        { title:'Renewable Electricity',body:"Intel reaches 99% renewable electricity usage worldwide, cutting carbon intensity across operations.", detail:"This achievement supports sustainable growth across Intel's supply chain." },
+        { title:'Sustainability Summit',body:"Intel hosts the Sustainability Summit, inviting partners and experts to advance green semiconductor manufacturing.", detail:"The summit highlights collaboration, innovation, and measurable impact." },
+      ]
+    },
+
+    ar: {
+      dir: 'rtl',
+      brandName: 'إنتل',
+      heroTitle: 'الاستدامة عبر العصور',
+      heroSubtitle: 'استكشف رحلة إنتل في الابتكار والاستدامة — جدول زمني حديث للمحطات البارزة التي شكّلت تكنولوجيا أنظف ونموًا أخضر.',
+      tlEyebrow: 'مسيرتنا',
+      tlTitle: 'محطات الاستدامة',
+      tlDesc: 'من التأسيس إلى الالتزامات بالحياد الكربوني — استكشف اللحظات الرئيسية التي حددت مسار إنتل البيئي.',
+      scrollNote: 'مرر أفقيًا لاستكشاف محطات الاستدامة في إنتل',
+      pillarsEyebrow: 'التزاماتنا',
+      pillarsHeading: 'قيادة التغيير عبر ثلاثة محاور',
+      pillarsDesc: 'تُبنى استراتيجية الاستدامة في إنتل على ثلاثة محاور أساسية للأثر توجّه كل قرار نتخذه.',
+      pillars: [
+        { title:'استراتيجية RISE', body:'في إطار استراتيجيتها RISE (المسؤولة والشاملة والمستدامة والممكِّنة)، حددت إنتل أهدافًا طموحة لعام 2030، بما في ذلك دفع التقدم على مستوى الصناعة في مجال العمل المناخي وإدارة المياه والنفايات.', learn:'تعلم أكثر ←', modal:'استراتيجية RISE هي الإطار الشامل لإنتل للأعمال المسؤولة. وتغطي العمل المناخي وأهداف القوى العاملة الشاملة واستدامة سلسلة التوريد وتمكين العملاء من تحقيق أهداف الاستدامة الخاصة بهم من خلال تقنيات إنتل.' },
+        { title:'الالتزام',        body:'في عام 2022، تعهدت إنتل بتحقيق صافي انبعاثات صفرية للغازات المسببة للاحتباس الحراري (النطاقان 1 و2) بحلول عام 2040. ويستند هذا الالتزام إلى عقود من المبادرات والشراكات البيئية في جميع أنحاء صناعة أشباه الموصلات.', learn:'تعلم أكثر ←', modal:'يشمل التزام إنتل بصافي الانبعاثات الصفري انبعاثات النطاق 1 و2 في جميع عملياتها العالمية. وتستثمر الشركة في الطاقة المتجددة والتصنيع الموفر للطاقة وأنظمة تقليل المواد الكيميائية لخفض بصمتها الكربونية.' },
+        { title:'المياه والنفايات', body:'تحافظ إنتل على مليارات الجالونات من المياه سنويًا، وتتعاون مع المجتمعات المحلية لاستعادة مستجمعات المياه. كما تُعيد إنتل تدوير المواد لتقليل النفايات وتعزيز الاقتصاد الدائري.', learn:'تعلم أكثر ←', modal:'يستهدف برنامج إنتل لإدارة المياه تحقيق استخدام صافٍ إيجابي للمياه عن طريق استعادة كميات أكبر مما تستهلكه. أما على صعيد النفايات، فقد حققت إنتل ما يقارب الصفر في مواقع متعددة من خلال إعادة التدوير والاسترداد.' },
+      ],
+      newsEyebrow: 'الاشتراك في النشرة البريدية',
+      newsTitle: 'انضم إلى نشرتنا البريدية للاستدامة',
+      newsDesc: 'احصل على قصص وتحديثات للتقدم ونصائح حول الطاقة المتجددة والابتكار المسؤول مباشرة في صندوق بريدك.',
+      labelName: 'الاسم الكامل', phName: 'اسمك',
+      labelEmail: 'البريد الإلكتروني', phEmail: 'you@example.com',
+      emailHint: 'لن نشارك بريدك الإلكتروني أبدًا.',
+      labelLang: 'اللغة المفضلة',
+      langHint: 'اختر لغة تحديثات النشرة البريدية.',
+      btnSubscribe: 'اشترك الآن',
+      formNote: 'الانضمام إلى نشرتنا يساعد على نشر الابتكار المستدام عبر الفرق العالمية.',
+      modalClose: 'إغلاق',
+      footerNote: 'مبني للفرق الشاملة واللغات العالمية.',
+      cards: [
+        { title:'تأسيس إنتل',           body:'أعاد روبرت نويس وغوردون مور تسمية الشركة من NM Electronics إلى Intel Corporation، فاتحين الباب أمام الابتكار المستقبلي.', detail:'وضع القادة الأوائل الأساس للتطوير التكنولوجي المسؤول والرعاية البيئية طويلة الأمد.' },
+        { title:'أول معالج دقيق',        body:'أطلقت إنتل معالج 4004، أول معالج دقيق تجاري في العالم، وهو إنجاز غيّر كفاءة الحوسبة.', detail:'أدت الرقائق الأصغر بالصناعة نحو استهلاك طاقة أقل وتصميم أذكى للأجهزة.' },
+        { title:'معالج 8086',             body:'أُطلق معالج 8086 مرسيًا بنية x86 المستخدمة في ملايين الأجهزة حول العالم.', detail:'شهد هذا العصر توسعًا في الأداء والكفاءة في الحوسبة.' },
+        { title:'معالج 386',              body:'قدّمت إنتل معالج 386 مُدخلةً بنية 32 بت وتعدد المهام المتقدم إلى الحواسيب الشخصية.', detail:'أتاح التحرك نحو أنظمة أكثر قدرةً استخدامًا أذكى للطاقة.' },
+        { title:'ذروة انبعاثات الغازات', body:'شهدت إنتل أعلى مستويات الانبعاثات السنوية مع نمو عملياتها مما دفع إلى استثمارات كبرى في الطاقة المتجددة.', detail:'أطلق هذا التحول تركيزًا أقوى على الكفاءة وتقليل النفايات والتصنيع الأنظف.' },
+        { title:'استراتيجية RISE',        body:'أطلقت إنتل استراتيجية RISE مُحددةً أهداف 2030 للمناخ والمياه والنفايات.', detail:'يقود هذا التحول الاستراتيجي التقدم الداخلي في الاستدامة والتعاون الصناعي.' },
+        { title:'الحياد الكربوني 2040',   body:'التزمت إنتل بتحقيق انبعاثات صافية صفرية في عملياتها العالمية بحلول 2040.', detail:'يعزز هذا التعهد التوسع طويل الأمد في الطاقة المتجددة وبرامج تخفيض الكربون.' },
+        { title:'الكهرباء المتجددة',      body:'بلغت إنتل نسبة 99% من الكهرباء المتجددة على مستوى العالم مخفضةً كثافة الكربون في عملياتها.', detail:'يدعم هذا الإنجاز النمو المستدام عبر سلسلة توريد إنتل.' },
+        { title:'قمة الاستدامة',          body:'استضافت إنتل قمة الاستدامة مدعوةً الشركاء والخبراء للنهوض بتصنيع أشباه الموصلات الخضراء.', detail:'تُبرز القمة التعاون والابتكار والأثر القابل للقياس.' },
+      ]
+    },
+
+    es: {
+      dir: 'ltr',
+      brandName: 'intel',
+      heroTitle: 'Sostenibilidad a través de los tiempos',
+      heroSubtitle: 'Explora el viaje de innovación y sostenibilidad de Intel — una línea de tiempo moderna de hitos que dieron forma a una tecnología más limpia y un crecimiento más verde.',
+      tlEyebrow: 'Nuestro camino',
+      tlTitle: 'Hitos en sostenibilidad',
+      tlDesc: 'Desde la fundación hasta los compromisos de cero emisiones netas — explora los momentos clave que definieron el camino ambiental de Intel.',
+      scrollNote: 'Desplázate horizontalmente para explorar los hitos de sostenibilidad de Intel',
+      pillarsEyebrow: 'Nuestros compromisos',
+      pillarsHeading: 'Impulsando el cambio en tres pilares',
+      pillarsDesc: 'La estrategia de sostenibilidad de Intel se basa en tres áreas de impacto que guían cada decisión que tomamos.',
+      pillars: [
+        { title:'Estrategia RISE', body:'Dentro de la estrategia RISE de Intel (Responsable, Inclusiva, Sostenible y Habilitadora), Intel estableció objetivos ambiciosos para 2030, impulsando la acción climática, la gestión del agua y los residuos a nivel industrial.', learn:'Saber más →', modal:'La estrategia RISE es el marco general de Intel para los negocios responsables. Cubre la acción climática, los objetivos de inclusión laboral, la sostenibilidad de la cadena de suministro y habilitar a los clientes para alcanzar sus propios objetivos de sostenibilidad.' },
+        { title:'Compromiso',      body:'En 2022, Intel se comprometió a lograr emisiones netas cero de gases de efecto invernadero (Alcances 1 y 2) para 2040, respaldado por alianzas e iniciativas ambientales en toda la industria de semiconductores.', learn:'Saber más →', modal:'El compromiso de Intel abarca las emisiones de los Alcances 1 y 2 en todas sus operaciones globales. La empresa invierte en energías renovables, fabricación eficiente y sistemas de reducción química para reducir su huella de carbono.' },
+        { title:'Agua y Residuos', body:'Intel conserva miles de millones de galones de agua anualmente y colabora con comunidades locales para restaurar cuencas hidrográficas. También recicla materiales para reducir residuos y promover la economía circular.', learn:'Saber más →', modal:'El programa de gestión del agua de Intel tiene como objetivo un uso neto positivo del agua restaurando más de lo que consume en zonas de alto estrés hídrico. En cuanto a residuos, Intel ha logrado residuos casi nulos en múltiples sitios mediante reciclaje y recuperación de materiales.' },
+      ],
+      newsEyebrow: 'Suscripción al boletín',
+      newsTitle: 'Únete a nuestro boletín de sostenibilidad',
+      newsDesc: 'Recibe historias, actualizaciones de progreso y consejos sobre energía renovable e innovación responsable directamente en tu bandeja de entrada.',
+      labelName: 'Nombre completo', phName: 'Tu nombre',
+      labelEmail: 'Correo electrónico', phEmail: 'tu@ejemplo.com',
+      emailHint: 'Nunca compartiremos tu dirección de correo electrónico.',
+      labelLang: 'Idioma preferido',
+      langHint: 'Elige el idioma para las actualizaciones del boletín.',
+      btnSubscribe: 'Suscribirse ahora',
+      formNote: 'Unirte a nuestro boletín ayuda a compartir la innovación sostenible con equipos globales.',
+      modalClose: 'Cerrar',
+      footerNote: 'Construido para equipos inclusivos y lenguajes globales.',
+      cards: [
+        { title:'Fundación de Intel',      body:'Robert Noyce y Gordon Moore renombran la empresa NM Electronics a Intel Corporation, abriendo la puerta a la innovación futura.', detail:'El liderazgo temprano sentó las bases para el desarrollo tecnológico responsable y la gestión ambiental a largo plazo.' },
+        { title:'Primer Microprocesador',  body:'Intel presenta el 4004, el primer microprocesador comercial del mundo, transformando la eficiencia informática.', detail:'Los chips más pequeños llevaron a la industria hacia menor consumo energético y diseño más inteligente.' },
+        { title:'Procesador 8086',         body:'Se lanza el procesador 8086, estableciendo la arquitectura x86 utilizada en millones de dispositivos en todo el mundo.', detail:'Esta era marcó la expansión en rendimiento y eficiencia informática.' },
+        { title:'Procesador 386',          body:'Intel presenta el procesador 386, trayendo arquitectura de 32 bits y multitarea avanzada a las computadoras personales.', detail:'El avance hacia sistemas más capaces también permitió un uso más inteligente de la energía.' },
+        { title:'Pico de Emisiones GEI',   body:'Intel experimenta sus mayores emisiones anuales, lo que impulsó grandes inversiones en energía renovable.', detail:'La respuesta lanzó un enfoque más fuerte en eficiencia, reducción de residuos y fabricación más limpia.' },
+        { title:'Estrategia RISE',         body:'Intel lanza la estrategia RISE con objetivos para 2030 en clima, agua y residuos.', detail:'Este cambio estratégico impulsa el progreso interno en sostenibilidad y la colaboración industrial.' },
+        { title:'Cero Emisiones para 2040',body:'Intel se compromete a lograr cero emisiones netas de gases de efecto invernadero para 2040.', detail:'El compromiso refuerza el escalado a largo plazo de energías renovables y programas de reducción de carbono.' },
+        { title:'Electricidad Renovable',  body:'Intel alcanza el 99% de uso de electricidad renovable en todo el mundo, reduciendo la intensidad de carbono.', detail:'Este logro apoya el crecimiento sostenible en la cadena de suministro de Intel.' },
+        { title:'Cumbre de Sostenibilidad',body:'Intel celebra la Cumbre de Sostenibilidad, invitando a socios y expertos a avanzar en la fabricación verde de semiconductores.', detail:'La cumbre destaca la colaboración, innovación e impacto medible.' },
+      ]
+    },
+
+    fr: {
+      dir: 'ltr',
+      brandName: 'intel',
+      heroTitle: 'La durabilité à travers les âges',
+      heroSubtitle: "Explorez le parcours d'innovation et de durabilité d'Intel — une chronologie moderne des jalons qui ont façonné une technologie plus propre et une croissance plus verte.",
+      tlEyebrow: 'Notre parcours',
+      tlTitle: 'Jalons en matière de durabilité',
+      tlDesc: "De la fondation aux engagements zéro émission nette — explorez les moments clés qui ont défini le chemin environnemental d'Intel.",
+      scrollNote: "Faites défiler horizontalement pour explorer les jalons de durabilité d'Intel",
+      pillarsEyebrow: 'Nos engagements',
+      pillarsHeading: 'Conduire le changement sur trois piliers',
+      pillarsDesc: "La stratégie de durabilité d'Intel repose sur trois domaines d'impact essentiels qui guident chaque décision.",
+      pillars: [
+        { title:'Stratégie RISE', body:"Dans le cadre de la stratégie RISE d'Intel (Responsable, Inclusive, Durable et Habilitante), Intel a fixé des objectifs ambitieux pour 2030, favorisant l'action climatique, la gestion de l'eau et des déchets.", learn:'En savoir plus →', modal:"La stratégie RISE est le cadre global d'Intel pour les affaires responsables. Elle couvre l'action climatique, les objectifs d'inclusion de la main-d'œuvre, la durabilité de la chaîne d'approvisionnement et l'autonomisation des clients." },
+        { title:'Engagement',     body:"En 2022, Intel s'est engagée à atteindre des émissions nettes nulles de gaz à effet de serre (Scopes 1 et 2) d'ici 2040, soutenu par des partenariats et des initiatives environnementales dans l'industrie des semi-conducteurs.", learn:'En savoir plus →', modal:"L'engagement net zéro d'Intel couvre les émissions des Scopes 1 et 2 dans toutes ses opérations mondiales. L'entreprise investit dans les énergies renouvelables, la fabrication efficace et les systèmes de réduction chimique." },
+        { title:'Eau et Déchets', body:"Intel conserve des milliards de gallons d'eau chaque année et collabore avec les communautés locales pour restaurer les bassins versants. Intel recycle également les déchets pour promouvoir l'économie circulaire.", learn:'En savoir plus →', modal:"Le programme de gestion de l'eau d'Intel vise une utilisation nette positive de l'eau en restituant plus qu'elle n'en consomme dans les zones à fort stress hydrique. Pour les déchets, Intel a atteint zéro déchet dans de nombreux sites." },
+      ],
+      newsEyebrow: 'Inscription à la newsletter',
+      newsTitle: 'Rejoignez notre newsletter sur la durabilité',
+      newsDesc: "Recevez des histoires, des mises à jour et des conseils sur les énergies renouvelables et l'innovation responsable directement dans votre boîte mail.",
+      labelName: 'Nom complet', phName: 'Votre nom',
+      labelEmail: 'Adresse e-mail', phEmail: 'vous@exemple.com',
+      emailHint: 'Nous ne partagerons jamais votre adresse e-mail.',
+      labelLang: 'Langue préférée',
+      langHint: 'Choisissez la langue pour les mises à jour de la newsletter.',
+      btnSubscribe: "S'abonner maintenant",
+      formNote: "Rejoindre notre newsletter aide à partager l'innovation durable avec des équipes mondiales.",
+      modalClose: 'Fermer',
+      footerNote: 'Conçu pour des équipes inclusives et des langues mondiales.',
+      cards: [
+        { title:'Fondation d\'Intel',       body:'Robert Noyce et Gordon Moore renomment la société en Intel Corporation, ouvrant la voie à l\'innovation future.', detail:'Les premiers dirigeants ont posé les bases d\'un développement technologique responsable.' },
+        { title:'Premier Microprocesseur',  body:'Intel présente le 4004, le premier microprocesseur commercial au monde, transformant l\'efficacité informatique.', detail:'Les puces plus petites ont orienté l\'industrie vers une consommation d\'énergie plus faible.' },
+        { title:'Processeur 8086',          body:'Le processeur 8086 est lancé, établissant l\'architecture x86 utilisée dans des millions d\'appareils.', detail:'Cette ère a marqué l\'expansion des performances et de l\'efficacité informatique.' },
+        { title:'Processeur 386',           body:'Intel présente le processeur 386, apportant une architecture 32 bits aux ordinateurs personnels.', detail:'L\'évolution vers des systèmes plus capables a également permis une utilisation plus intelligente de l\'énergie.' },
+        { title:'Pic d\'émissions GES',     body:'Intel connaît ses émissions annuelles les plus élevées, ce qui a déclenché de grands investissements dans les énergies renouvelables.', detail:'La réponse a lancé un accent plus fort sur l\'efficacité et la réduction des déchets.' },
+        { title:'Stratégie RISE',           body:'Intel lance la stratégie RISE avec des objectifs 2030 pour le climat, l\'eau et les déchets.', detail:'Ce changement stratégique favorise le progrès interne en matière de durabilité.' },
+        { title:'Zéro émission nette 2040', body:'Intel s\'engage à atteindre zéro émission nette de gaz à effet de serre pour 2040.', detail:'L\'engagement renforce le déploiement à long terme des énergies renouvelables.' },
+        { title:'Électricité renouvelable', body:'Intel atteint 99% d\'utilisation d\'électricité renouvelable dans le monde entier.', detail:'Cette réussite soutient la croissance durable dans la chaîne d\'approvisionnement d\'Intel.' },
+        { title:'Sommet sur la durabilité', body:'Intel organise le Sommet sur la durabilité, invitant des partenaires et des experts à faire progresser la fabrication verte.', detail:'Le sommet met en avant la collaboration, l\'innovation et l\'impact mesurable.' },
+      ]
+    },
+
+    zh: {
+      dir: 'ltr',
+      brandName: '英特尔',
+      heroTitle: '跨越时代的可持续发展',
+      heroSubtitle: '探索英特尔的创新与可持续发展之旅——一条现代时间轴，呈现塑造更清洁技术与更绿色增长的里程碑。',
+      tlEyebrow: '我们的历程',
+      tlTitle: '可持续发展里程碑',
+      tlDesc: '从创立到净零承诺——探索定义英特尔环保之路的关键时刻。',
+      scrollNote: '横向滚动探索英特尔的可持续发展里程碑',
+      pillarsEyebrow: '我们的承诺',
+      pillarsHeading: '三大支柱推动变革',
+      pillarsDesc: '英特尔的可持续发展战略建立在三个核心影响领域上，指导我们的每一个决策。',
+      pillars: [
+        { title:'RISE 战略', body:'在英特尔的 RISE 战略（负责任、包容、可持续和赋能）框架下，英特尔制定了雄心勃勃的 2030 年目标，推动行业层面的气候行动、水资源管理和废物管理。', learn:'了解更多 →', modal:'RISE 战略是英特尔负责任商业的总体框架，涵盖气候行动、包容性劳动力目标、供应链可持续性，以及通过英特尔技术帮助客户实现自身可持续发展目标。' },
+        { title:'承诺',     body:'2022年，英特尔承诺到2040年实现全球运营的温室气体净零排放（范围1和2），这一承诺得到半导体行业合作伙伴关系和环境举措的支持。', learn:'了解更多 →', modal:'英特尔的净零承诺涵盖所有全球业务的范围1和2排放。公司在可再生能源、节能制造和化学减排系统方面进行投资，以系统性地减少碳足迹。' },
+        { title:'水资源与废物', body:'英特尔每年节约数十亿加仑的水，并与当地社区合作恢复流域。英特尔还回收废料以减少垃圾填埋，并促进循环经济原则。', learn:'了解更多 →', modal:'英特尔的水资源管理计划旨在通过在高压力地区恢复比消耗更多的水来实现净正水使用。在废物方面，英特尔通过回收、再利用和材料回收在多个站点实现了近零废物填埋。' },
+      ],
+      newsEyebrow: '订阅简报',
+      newsTitle: '加入我们的可持续发展简报',
+      newsDesc: '直接将有关可再生能源和负责任创新的故事、进展更新和技巧发送到您的收件箱。',
+      labelName: '全名', phName: '您的姓名',
+      labelEmail: '电子邮件地址', phEmail: 'you@example.com',
+      emailHint: '我们永远不会分享您的电子邮件地址。',
+      labelLang: '首选语言',
+      langHint: '选择简报更新的语言。',
+      btnSubscribe: '立即订阅',
+      formNote: '加入我们的简报有助于在全球团队中分享可持续创新。',
+      modalClose: '关闭',
+      footerNote: '为包容性团队和全球语言而构建。',
+      cards: [
+        { title:'英特尔成立',     body:'罗伯特·诺伊斯和戈登·摩尔将新成立的公司更名为英特尔公司，为未来创新打开了大门。', detail:'早期领导层为负责任的技术开发和长期环境管理奠定了基础。' },
+        { title:'首款微处理器',   body:'英特尔推出4004，世界上第一款商用微处理器，彻底改变了计算效率。', detail:'更小的芯片引领行业走向更低功耗和更智能的设备设计。' },
+        { title:'8086处理器',     body:'8086处理器发布，建立了在全球数百万设备中使用的x86架构。', detail:'这个时代标志着计算性能和效率的扩展。' },
+        { title:'386处理器',      body:'英特尔推出386处理器，为个人计算机带来32位架构和高级多任务处理。', detail:'向更强大系统的转变也实现了更智能的能源利用。' },
+        { title:'温室气体排放峰值',body:'随着运营规模扩大，英特尔经历了最高年度排放量，这促使对可再生能源进行重大投资。', detail:'这一反应推动了对效率、减少废物和更清洁制造的更强关注。' },
+        { title:'RISE战略',       body:'英特尔推出RISE战略，为气候、水和废物行动引入2030年目标。', detail:'这一战略转变推动了内部可持续发展进展和行业合作。' },
+        { title:'2040年净零排放', body:'英特尔承诺到2040年在全球运营中实现温室气体净零排放。', detail:'这一承诺强化了可再生能源和减碳计划的长期扩展。' },
+        { title:'可再生电力',     body:'英特尔在全球实现99%的可再生电力使用，降低运营中的碳强度。', detail:'这一成就支持了英特尔供应链的可持续增长。' },
+        { title:'可持续发展峰会', body:'英特尔举办可持续发展峰会，邀请合作伙伴和专家推进绿色半导体制造。', detail:'峰会突出了合作、创新和可衡量的影响。' },
+      ]
+    },
+
+    hi: {
+      dir: 'ltr',
+      brandName: 'इंटेल',
+      heroTitle: 'युगों से स्थिरता',
+      heroSubtitle: 'इंटेल की नवाचार और स्थिरता यात्रा का अन्वेषण करें — एक आधुनिक टाइमलाइन जो स्वच्छ तकनीक और हरित विकास को आकार देने वाले मील के पत्थरों को दर्शाती है।',
+      tlEyebrow: 'हमारी यात्रा',
+      tlTitle: 'स्थिरता में मील के पत्थर',
+      tlDesc: 'स्थापना से शुद्ध-शून्य प्रतिबद्धताओं तक — इंटेल के पर्यावरण पथ को परिभाषित करने वाले प्रमुख क्षणों का अन्वेषण करें।',
+      scrollNote: 'इंटेल के स्थिरता मील के पत्थरों का अन्वेषण करने के लिए क्षैतिज रूप से स्क्रॉल करें',
+      pillarsEyebrow: 'हमारी प्रतिबद्धताएं',
+      pillarsHeading: 'तीन स्तंभों में परिवर्तन लाना',
+      pillarsDesc: 'इंटेल की स्थिरता रणनीति तीन मुख्य प्रभाव क्षेत्रों पर बनी है जो हमारे हर निर्णय का मार्गदर्शन करती है।',
+      pillars: [
+        { title:'RISE रणनीति', body:'इंटेल की RISE रणनीति (जिम्मेदार, समावेशी, टिकाऊ और सक्षम) के तहत, इंटेल ने 2030 के महत्वाकांक्षी लक्ष्य निर्धारित किए, जलवायु कार्रवाई, जल प्रबंधन और अपशिष्ट प्रबंधन को आगे बढ़ाया।', learn:'अधिक जानें →', modal:'RISE रणनीति जिम्मेदार व्यवसाय के लिए इंटेल का समग्र ढांचा है। इसमें जलवायु कार्रवाई, समावेशी कार्यबल लक्ष्य, आपूर्ति श्रृंखला स्थिरता और ग्राहकों को उनके स्वयं के स्थिरता लक्ष्यों को प्राप्त करने में सक्षम बनाना शामिल है।' },
+        { title:'प्रतिबद्धता', body:'2022 में, इंटेल ने 2040 तक ग्रीनहाउस गैस उत्सर्जन (स्कोप 1 और 2) शुद्ध-शून्य हासिल करने की प्रतिबद्धता जताई, जो अर्धचालक उद्योग में साझेदारी और पर्यावरण पहलों द्वारा समर्थित है।', learn:'अधिक जानें →', modal:'इंटेल की शुद्ध-शून्य प्रतिबद्धता सभी वैश्विक कार्यों में स्कोप 1 और 2 उत्सर्जन को कवर करती है। कंपनी नवीकरणीय ऊर्जा, ऊर्जा-कुशल विनिर्माण और रासायनिक उपशमन प्रणालियों में निवेश करती है।' },
+        { title:'जल और अपशिष्ट', body:'इंटेल सालाना अरबों गैलन पानी बचाती है और स्थानीय समुदायों के साथ जलग्रहण क्षेत्रों को बहाल करने के लिए सहयोग करती है। इंटेल लैंडफिल को कम करने और परिपत्र अर्थव्यवस्था को बढ़ावा देने के लिए कचरे को भी पुनर्चक्रित करती है।', learn:'अधिक जानें →', modal:'इंटेल का जल प्रबंधन कार्यक्रम उच्च-तनाव वाले क्षेत्रों में जितना उपभोग करती है उससे अधिक स्थानीय जलग्रहण क्षेत्रों में वापस लाकर शुद्ध सकारात्मक जल उपयोग का लक्ष्य रखती है।' },
+      ],
+      newsEyebrow: 'न्यूज़लेटर सदस्यता',
+      newsTitle: 'हमारे स्थिरता न्यूज़लेटर में शामिल हों',
+      newsDesc: 'नवीकरणीय ऊर्जा और जिम्मेदार नवाचार पर कहानियां, प्रगति अपडेट और सुझाव सीधे अपने इनबॉक्स में प्राप्त करें।',
+      labelName: 'पूरा नाम', phName: 'आपका नाम',
+      labelEmail: 'ईमेल पता', phEmail: 'you@example.com',
+      emailHint: 'हम कभी भी आपका ईमेल पता साझा नहीं करेंगे।',
+      labelLang: 'पसंदीदा भाषा',
+      langHint: 'न्यूज़लेटर अपडेट के लिए भाषा चुनें।',
+      btnSubscribe: 'अभी सदस्यता लें',
+      formNote: 'हमारे न्यूज़लेटर में शामिल होना वैश्विक टीमों में टिकाऊ नवाचार साझा करने में मदद करता है।',
+      modalClose: 'बंद करें',
+      footerNote: 'समावेशी टीमों और वैश्विक भाषाओं के लिए बनाया गया।',
+      cards: [
+        { title:'इंटेल की स्थापना',    body:'रॉबर्ट नॉयस और गॉर्डन मूर ने NM Electronics का नाम बदलकर Intel Corporation किया, भविष्य के नवाचार का द्वार खोला।', detail:'शुरुआती नेतृत्व ने जिम्मेदार तकनीकी विकास की नींव रखी।' },
+        { title:'पहला माइक्रोप्रोसेसर', body:'इंटेल ने 4004 पेश किया, दुनिया का पहला व्यावसायिक माइक्रोप्रोसेसर, जिसने कंप्यूटिंग दक्षता को बदल दिया।', detail:'छोटी चिप्स ने उद्योग को कम बिजली और स्मार्ट डिवाइस डिजाइन की ओर ले गई।' },
+        { title:'8086 प्रोसेसर',        body:'8086 प्रोसेसर लॉन्च हुआ, दुनिया भर के लाखों उपकरणों में उपयोग की जाने वाली x86 आर्किटेक्चर स्थापित की।', detail:'इस युग ने कंप्यूटिंग प्रदर्शन और दक्षता में विस्तार को चिह्नित किया।' },
+        { title:'386 प्रोसेसर',         body:'इंटेल ने 386 प्रोसेसर पेश किया, पर्सनल कंप्यूटर में 32-बिट आर्किटेक्चर लाया।', detail:'अधिक सक्षम सिस्टम की ओर कदम ने स्मार्ट ऊर्जा उपयोग को भी सक्षम किया।' },
+        { title:'GHG उत्सर्जन शिखर',   body:'इंटेल का उच्चतम वार्षिक उत्सर्जन हुआ जिसने नवीकरणीय ऊर्जा में बड़े निवेश को प्रेरित किया।', detail:'इस प्रतिक्रिया ने दक्षता और स्वच्छ विनिर्माण पर मजबूत ध्यान केंद्रित किया।' },
+        { title:'RISE रणनीति',          body:'इंटेल ने RISE रणनीति लॉन्च की, जलवायु, पानी और अपशिष्ट के लिए 2030 लक्ष्य पेश किए।', detail:'यह रणनीतिक बदलाव स्थिरता में आंतरिक प्रगति को आगे बढ़ाता है।' },
+        { title:'2040 तक नेट-ज़ीरो',    body:'इंटेल ने 2040 तक वैश्विक संचालन में शुद्ध-शून्य ग्रीनहाउस गैस उत्सर्जन की प्रतिबद्धता जताई।', detail:'यह प्रतिज्ञा नवीकरणीय ऊर्जा के दीर्घकालिक स्केलिंग को मजबूत करती है।' },
+        { title:'नवीकरणीय बिजली',       body:'इंटेल ने विश्व स्तर पर 99% नवीकरणीय बिजली उपयोग हासिल किया।', detail:'यह उपलब्धि इंटेल की आपूर्ति श्रृंखला में टिकाऊ विकास का समर्थन करती है।' },
+        { title:'स्थिरता शिखर सम्मेलन', body:'इंटेल ने स्थिरता शिखर सम्मेलन आयोजित किया, साझेदारों और विशेषज्ञों को हरित अर्धचालक विनिर्माण को आगे बढ़ाने के लिए आमंत्रित किया।', detail:'शिखर सम्मेलन सहयोग, नवाचार और मापनीय प्रभाव पर प्रकाश डालता है।' },
+      ]
+    }
+  };
+
+  // Pillar modal data index
+  let currentPillarIndex = 0;
+
+  // ─── APPLY TRANSLATION ───────────────────────────────────────────────────────
+  function applyTranslation(lang) {
+    const t = T[lang];
+    if (!t) return;
+
+    // Direction
+    document.documentElement.setAttribute('dir', t.dir);
+    document.documentElement.setAttribute('lang', lang);
+
+    // Active pill
+    document.querySelectorAll('.lang-pill').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.lang === lang);
+    });
+
+    // Hero
+    document.getElementById('brand-name').textContent   = t.brandName;
+    document.getElementById('hero-title').textContent   = t.heroTitle;
+    document.getElementById('hero-subtitle').textContent = t.heroSubtitle;
+
+    // Timeline header
+    document.getElementById('tl-eyebrow').textContent = t.tlEyebrow;
+    document.getElementById('tl-title').textContent   = t.tlTitle;
+    document.getElementById('tl-desc').textContent    = t.tlDesc;
+    document.getElementById('scroll-note').childNodes[document.getElementById('scroll-note').childNodes.length - 1].textContent = ' ' + t.scrollNote;
+
+    // Timeline cards
+    document.querySelectorAll('.timeline-card').forEach((card, i) => {
+      const c = t.cards[i];
+      if (!c) return;
+      card.querySelector('.card-title').textContent     = c.title;
+      card.querySelector('.card-body-text').textContent = c.body;
+      card.querySelector('.card-detail').textContent    = c.detail;
+    });
+
+    // Pillars section
+    document.getElementById('pillars-eyebrow').textContent = t.pillarsEyebrow;
+    document.getElementById('pillars-heading').textContent = t.pillarsHeading;
+    document.getElementById('pillars-desc').textContent    = t.pillarsDesc;
+    t.pillars.forEach((p, i) => {
+      document.getElementById('pillar-title-' + i).textContent = p.title;
+      document.getElementById('pillar-body-' + i).textContent  = p.body;
+      document.getElementById('pillar-learn-' + i).textContent = p.learn;
+    });
+
+    // Newsletter
+    document.getElementById('news-eyebrow').textContent      = t.newsEyebrow;
+    document.getElementById('newsletter-heading').textContent = t.newsTitle;
+    document.getElementById('news-desc').textContent          = t.newsDesc;
+    document.getElementById('label-name').textContent         = t.labelName;
+    document.getElementById('subscriber-name').placeholder    = t.phName;
+    document.getElementById('label-email').textContent        = t.labelEmail;
+    document.getElementById('subscriber-email').placeholder   = t.phEmail;
+    document.getElementById('email-hint').textContent         = t.emailHint;
+    document.getElementById('label-lang').textContent         = t.labelLang;
+    document.getElementById('language-help').textContent      = t.langHint;
+    document.getElementById('btn-subscribe').textContent      = t.btnSubscribe;
+    document.getElementById('form-note').textContent          = t.formNote;
+    document.getElementById('modal-close-btn').textContent    = t.modalClose;
+    document.getElementById('footer-note').textContent        = t.footerNote;
+  }
+
+  // ─── PILLAR MODAL ────────────────────────────────────────────────────────────
+  document.getElementById('pillarModal').addEventListener('show.bs.modal', function(e) {
+    const trigger = e.relatedTarget;
+    const idx     = parseInt(trigger.dataset.pillar);
+    const lang    = document.documentElement.getAttribute('lang') || 'en';
+    const pillar  = T[lang] ? T[lang].pillars[idx] : T.en.pillars[idx];
+    document.getElementById('pillarModalLabel').textContent = pillar.title;
+    document.getElementById('pillarModalBody').textContent  = pillar.modal;
+  });
+
+  // ─── AUTO-DETECT LANGUAGE ────────────────────────────────────────────────────
+  // Detects browser language and applies it if supported, otherwise defaults to English
+  (function autoDetect() {
+    const supported = Object.keys(T);
+    const browserLangs = navigator.languages || [navigator.language || 'en'];
+    for (const bl of browserLangs) {
+      const code = bl.split('-')[0].toLowerCase();
+      if (supported.includes(code)) {
+        applyTranslation(code);
+        return;
+      }
+    }
+    applyTranslation('en');
+  })();
+  </script>
 </body>
 </html>
